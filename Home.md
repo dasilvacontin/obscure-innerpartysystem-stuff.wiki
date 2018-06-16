@@ -12,4 +12,17 @@ And I say you(?) baby
 love might, bring us back together
 ```
 
+## ??? awesome outro
+
+https://youtu.be/IhLCqA9llpM?t=3m24s
+
+Must be a remix of a song, but no idea. First time I ever hear them play this.
+
+Tentative transcript: (super inaccurate)
+```
+it's just
+it's just
+it's
+all they say/things i'm true? (repeat)
+```
 
