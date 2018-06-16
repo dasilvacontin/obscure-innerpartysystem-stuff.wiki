@@ -26,8 +26,8 @@ and it doesn't seem to matter
 what I make you believe
 and the secrets I've been keeping, are only keeping me
 
-I have no way ... place
-across
+I have no way (we have?) ... place
+a shiver across the ... came here (??)
 and with so much love to give, why should I do?
 how can it be so hard to find a simple way to get back to you?
 
